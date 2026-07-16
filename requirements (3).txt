@@ -1,0 +1,12 @@
+streamlit
+torch
+torchvision
+dlib
+ftfy
+regex
+tqdm
+ninja
+numpy
+Pillow
+matplotlib
+git+https://github.com/openai/CLIP.git

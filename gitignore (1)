@@ -1,0 +1,6 @@
+SAM/
+*.dat
+*.pt
+*.jpg
+__pycache__/
+.streamlit/secrets.toml
